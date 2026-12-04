@@ -13,7 +13,6 @@
 [![MCP endpoint](https://img.shields.io/badge/MCP-streamable_HTTP-6d28d9)](https://sperax-trading-desk.pages.dev/#install)
 [![Tools](https://img.shields.io/badge/tools-43_read--only-0f766e)](https://sperax-trading-desk.pages.dev/tools)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Website](https://img.shields.io/badge/website-sperax--trading--desk.pages.dev-0f766e)](https://sperax-trading-desk.pages.dev/)
 
 Official Sperax Trading Desk plugin for ChatGPT, live in the
 [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c).
