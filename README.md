@@ -25,7 +25,7 @@ build transactions or sign anything, and needs no sign-in.
 
 | | |
 |---|---|
-| Listing | [Sperax Trading Desk](https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c) · developer Sperax · category Finance |
+| ChatGPT Plugin | [Sperax Trading Desk](https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c) · developer Sperax · category Finance |
 | Version | 2.0.0, live since 2026-11-17 |
 | MCP endpoint | `https://chat.sperax.io/webapi/mcp/trading-copilot` (streamable HTTP, no auth) |
 | Website | [sperax-trading-desk.pages.dev](https://sperax-trading-desk.pages.dev/) · <https://www.sperax.io> · <https://chat.sperax.io> |
